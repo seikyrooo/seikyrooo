@@ -3,17 +3,17 @@
 <br>
 
 **Talking about Personal Stuffs:**
-- 👨🏽‍💻 I’m currently use laravel and use kotlin for android;
-- 🌱 I’m currently learning react and flutter; 
+- 👨🏽‍💻 I’m currently use Laravel for Backend and Nuxt for Frontend;
+- 🌱 I’m currently learning Golang; 
 - 🤔 My interests with JavaScript programming language;
-- 💼 I am a vocational school student majoring in Software Engineering;
+- 💼 I currently work as a DevOps and Network Engineer;
 - 💬 Ask me about anything, I am happy to help;
 - 📫 Please email via dwiko.dev@gmail.com to reach me.
 
 
-<a href="https://github.com/seikyrooo">
+<!-- <a href="https://github.com/seikyrooo">
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=seikyrooo&count_private=true&show_icons=true&theme=chartreuse-dark" />
 </a>
 <a href="https://github.com/seikyrooo">
   <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seikyrooo&layout=compact&theme=chartreuse-dark&langs_count=8" />
-</a>
+</a> -->
